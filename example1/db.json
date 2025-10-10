@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "submitter": "test1",
+      "agency": "test1",
+      "solicitation": "test1",
+      "id": "ee3a"
+    },
+    {
+      "id": "0d53",
+      "submitter": "test",
+      "agency": "test",
+      "solicitation": "test"
+    }
+  ]
+}
