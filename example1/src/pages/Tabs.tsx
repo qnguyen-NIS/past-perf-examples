@@ -12,18 +12,22 @@ export default function Tabs ({ tabs, children }: TabsProps) {
 
   return (
     <div>
-      <div>
+      <div style={{display:'flex', gap: 20}}>
         {tabs.map((tab, index) => (
           <button
             key={index}
-            onClick={() => setActiveTab(index)}>
+            onClick={() => setActiveTab(index)}
+            style={{width: '175px', padding: '8px', 
+              border: '1px solid #ddd', borderRadius: '6px 6px 0 0', 
+              background: activeTab === index ? '#ddd' : '#fff', cursor: 'pointer'
+            }}>
             {tab}
           </button>
         ))}
       </div>
 
-      {/* If tab is active */}
-      <div>
+      {/* Show content if tab is active */}
+      <div style={{padding: 24, border: '1px solid #c7c7c7'}}>
         {children[activeTab]}
       </div>
     </div>
